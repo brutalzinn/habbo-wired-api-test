@@ -1,0 +1,14 @@
+# dependências
+node_modules
+
+# variáveis de ambiente (chaves WIRED) — só o exemplo vai pro git
+.env
+.env.*
+!.env.example
+
+# logs
+npm-debug.log*
+*.log
+
+# sistema
+.DS_Store
