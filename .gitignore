@@ -12,3 +12,8 @@ npm-debug.log*
 
 # sistema
 .DS_Store
+
+# prisma: client gerado e banco sqlite local
+/generated/prisma
+*.db
+*.db-journal
